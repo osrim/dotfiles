@@ -11,6 +11,8 @@ export EDITOR=nvim
 export SSH_AUTH_SOCK=~/Library/Group\ Containers/2BUA8C4S2C.com.1password/t/agent.sock
 export COPILOT_CUSTOM_INSTRUCTIONS_DIRS="$HOME"
 export CRUSH_SKILLS_DIR="$HOME/.agents/skills"
+export T3CODE_TELEMETRY_ENABLED=false
+export T3CODE_OTEL_SDK_DISABLED=true
 
 # Force emacs mode before plugins bind keys (EDITOR=nvim makes zsh default to vi mode)
 bindkey -e
