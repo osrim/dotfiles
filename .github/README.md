@@ -29,6 +29,7 @@ Install [Homebrew](https://brew.sh) first, then:
 brew install yadm
 yadm clone https://github.com/osrim/dotfiles.git
 brew bundle --file ~/.homebrew/Brewfile
+git clone https://github.com/Aloxaf/fzf-tab ~/.fzf-tab
 ```
 
 ## Local config
