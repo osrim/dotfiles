@@ -531,3 +531,14 @@ theme_light "catppuccin-latte"
 web_client {
     font "monospace"
 }
+explicit_theme_hue "dark"
+default_cwd "~/repositories"
+ui {
+    pane_frames {
+        hide_session_name true
+    }
+}
+terminal {
+    font "Google Sans Code"
+    font_size 13
+}
