@@ -131,6 +131,8 @@
   },
   "defaultRuntimeMode": "auto",
   "projectSettingsFolded": true,
+  "providerDisplayNamesMigrated": true,
+  "githubStarPromptDismissed": true,
   "idleCompaction": "off",
   "snoozeLimitedThreads": true,
   "autoResumeLimitedThreads": true,
@@ -167,6 +169,7 @@
   "providerInstances": {
     "claudeAgent": {
       "driver": "claudeAgent",
+      "usageAccess": "allowed",
       "config": {
         "idleCompaction": "off"
       }
@@ -180,6 +183,16 @@
         "distribution": "auto",
         "registryIconUrl": "https://cdn.agentclientprotocol.com/registry/v1/latest/github-copilot-cli.svg"
       }
+    },
+    "antigravity": {
+      "driver": "antigravity",
+      "displayName": "Antigravity",
+      "enabled": true,
+      "usageAccess": "allowed"
+    },
+    "codex": {
+      "driver": "codex",
+      "usageAccess": "allowed"
     }
   }
 }
